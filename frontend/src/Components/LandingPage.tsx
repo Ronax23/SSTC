@@ -5,6 +5,7 @@ import { Link } from 'react-router-dom'
 import CardsSec from '../assets/Reusable/CardsSec.js'
 import type { counterMap, dynamics } from '../assets/Loading/Types.ts'
 import data from "../../public/data.json"
+import { Helmet } from 'react-helmet-async'
 export default function LandingPage() {
     const [location, setLocation] = useState<{latitude: number; longitude: number}>({
     latitude: -23.1857,longitude: -45.8892});   
@@ -49,6 +50,23 @@ useEffect(() => {
 
   return (
     <>
+     <Helmet>
+        <title>Shiv Shakti Technocrates | Lathe Machine & Boring Machine Manufacturer in Faridabad</title>
+        <meta 
+          name="description" 
+          content="Shiv Shakti Technocrates is a manufacturer of lathe machines, horizontal boring machines and VMC machine job work based in Faridabad, Haryana since 2012." 
+        />
+        <meta name="keywords" content="lathe machine manufacturer Faridabad, horizontal boring machine, VMC job work, Shiv Shakti Technocrates" />
+        
+        {/* Open Graph for social sharing */}
+        <meta property="og:title" content="Shiv Shakti Technocrates | Machine Tool Manufacturer" />
+        <meta property="og:description" content="Manufacturer of lathe machines and horizontal boring machines in Faridabad since 2012." />
+        <meta property="og:type" content="website" />
+        <meta property="og:locale" content="en_IN" />
+        
+        {/* Canonical URL */}
+        <link rel="canonical" href="https://lemron.duckdns.org/" />
+      </Helmet>
     <header id='main'>
         <div id="carouselExampleAutoplaying" className="carousel slide" data-bs-ride="carousel">
   <div className="carousel-inner">

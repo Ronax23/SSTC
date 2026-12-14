@@ -1,5 +1,6 @@
 import { StrictMode } from 'react'
 import { Suspense, lazy } from 'react';
+import { HelmetProvider } from 'react-helmet-async';
 import { createRoot } from 'react-dom/client'
 import './index.css'
 import 'bootstrap/dist/css/bootstrap.min.css';
@@ -35,6 +36,7 @@ const DynamicBlog=lazy(()=> import('./assets/Reusable/DynamicBlog.tsx'));
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
+     <HelmetProvider>
     <BrowserRouter>
     <AnimatedCursor />
     <Suspense fallback={<LoaderError loading={true} />}>
@@ -104,5 +106,6 @@ createRoot(document.getElementById('root')!).render(
       </Routes>
           </Suspense>
     </BrowserRouter>
+    </HelmetProvider>
   </StrictMode>
 )

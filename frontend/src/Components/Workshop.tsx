@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'motion/react';
 import CardsSec from '../assets/Reusable/CardsSec.js';
 import type {Machine} from '../assets/Loading/Types.js'
 import { machines,WorkshopCards} from "../../public/data.json"
+import { Helmet } from 'react-helmet-async';
 
 function Workshop() {
   const [selectedMachine, setSelectedMachine] = useState<Machine | null>(null)
@@ -30,6 +31,26 @@ function Workshop() {
 
   return (
     <>
+    <Helmet>
+        <title>KAFO BMC-3122 Double Column VMC for Sale | Shiv Shakti Technocrates, Faridabad</title>
+        <meta
+          name="description"
+          content="KAFO BMC-3122 double column vertical machining center available from Shiv Shakti Technocrates, Faridabad. 3100×2200×850mm travel, 3000×2100mm table, 14,000kg load, BT50, 6000rpm, FANUC control. Manufacturer since 2012."
+        />
+        <meta
+          name="keywords"
+          content="KAFO BMC-3122, KAFO 3122 VMC, double column VMC for sale, KAFO VMC Faridabad, Shiv Shakti Technocrates, used KAFO machining center"
+        />
+
+        <meta property="og:title" content="KAFO BMC-3122 Double Column VMC | Shiv Shakti Technocrates" />
+        <meta
+          property="og:description"
+          content="3100×2200mm table, 14,000kg load, BT50, 6000rpm. KAFO BMC-3122 available from Faridabad manufacturer Shiv Shakti Technocrates."
+        />
+        <meta property="og:type" content="product" />
+
+        <link rel="canonical" href="https://lemron.duckdns.org/workshop" />
+      </Helmet>
       <header className="hero-container">
       {/* 1. The Video Background */}
       <video 
