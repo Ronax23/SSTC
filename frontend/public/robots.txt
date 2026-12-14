@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /$
+Allow: /services$
+Allow: /services/
+Allow: /workshop$
+Allow: /workshop/
+Disallow: /
+
+Sitemap: https://lemron.duckdns.org/sitemap.xml
