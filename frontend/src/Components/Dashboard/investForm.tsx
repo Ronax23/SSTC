@@ -74,7 +74,7 @@ const calculateMaturityDate = (startDate: Date | undefined, years: number = 0, m
 };
 
 function investForm() {
-   const {register,handleSubmit,setValue,formState: { errors },watch,unregister } = useForm<FormValues>({});
+   const {register,handleSubmit,setValue,formState: { errors },watch } = useForm<FormValues>({});
   const formRef = useRef<HTMLDivElement>(null);
   const [notesLength, setNotesLength] = useState<number>(0);
    const [showCalendar, setShowCalendar] = useState(false);
